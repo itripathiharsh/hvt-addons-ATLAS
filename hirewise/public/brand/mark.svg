@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Hirewise">
+  <!-- Placeholder mark until the real logo arrives: an open doorway with light coming through. -->
+  <defs>
+    <linearGradient id="hw-g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C4B6FF"/>
+      <stop offset=".5" stop-color="#7C63E0"/>
+      <stop offset="1" stop-color="#4A3797"/>
+    </linearGradient>
+    <linearGradient id="hw-l" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E4DCFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#141219"/>
+  <path d="M15 51V30a17 17 0 0 1 34 0v21z" fill="url(#hw-g)"/>
+  <path d="M24 51V31.5a8 8 0 0 1 16 0V51z" fill="url(#hw-l)"/>
+  <path d="M24 31.5 33 27v27.5L24 51z" fill="#2A2342"/>
+  <circle cx="36.6" cy="38.5" r="1.6" fill="#6E56CF"/>
+</svg>
