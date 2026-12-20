@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Placeholder mark: a top-down desk (square) and chair (circle). Final logo comes later. -->
+  <defs>
+    <linearGradient id="dk-g" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5AA2FF"/>
+      <stop offset="1" stop-color="#2F6FEB"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0F1524"/>
+  <rect x="14" y="13" width="36" height="22" rx="6" fill="url(#dk-g)"/>
+  <circle cx="32" cy="46" r="7" fill="#5AA2FF" fill-opacity=".9"/>
+  <rect x="14" y="13" width="36" height="22" rx="6" stroke="#fff" stroke-opacity=".18"/>
+</svg>
