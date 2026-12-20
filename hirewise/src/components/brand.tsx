@@ -7,8 +7,8 @@ export function Wordmark({ href = '/', light = false }: { href?: string; light?:
   return (
     <Link href={href} className="wordmark" aria-label="Hirewise home" style={light ? { color: '#fff' } : undefined}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/brand/mark.png" alt="" width={24} height={24} />
-      <span>Hirewise</span>
+      <img src="/brand/mark.png" alt="" width={40} height={40} />
+      <span>Hire<span className="wm-accent">wise</span></span>
     </Link>
   );
 }
@@ -38,7 +38,7 @@ export function PoweredByHirewise() {
   return (
     <a className="powered" href="/" target="_blank" rel="noopener">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/brand/mark.png" alt="" width={14} height={14} />
+      <img src="/brand/mark.png" alt="" width={18} height={18} />
       Powered by Hirewise
     </a>
   );

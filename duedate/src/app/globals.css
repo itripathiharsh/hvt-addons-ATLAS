@@ -572,6 +572,7 @@ a.file-row:hover { border-color: var(--line-strong); background: var(--paper); }
 /* Brand */
 .wordmark { display: inline-flex; align-items: center; gap: 9px; color: var(--ink); }
 .wordmark img { width: auto; }
+.wordmark .wm-accent { color: var(--em); }
 .wordmark span { font-weight: 650; letter-spacing: -0.035em; line-height: 1; }
 .by-hvt { position: relative; display: inline-block; flex-shrink: 0; color: inherit; }
 .by-hvt-stroke { position: absolute; inset: 0; background: currentColor; -webkit-mask: url('/brand/by-hvt.webp') center / contain no-repeat; mask: url('/brand/by-hvt.webp') center / contain no-repeat; }

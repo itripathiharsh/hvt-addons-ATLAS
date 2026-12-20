@@ -26,10 +26,10 @@ export function ByHvt() {
 
 export function Wordmark({ size = 16 }: { size?: number }) {
   return (
-    <span className="wordmark" style={{ fontSize: size }}>
+    <span className="wordmark" style={{ fontSize: Math.round(size * 1.2) }}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/brand/mark.png" alt="" width={size + 6} height={size + 6} style={{ width: size + 6, height: size + 6 }} />
-      Pulse
+      <img src="/brand/mark.png" alt="" width={Math.round(size * 2.1)} height={Math.round(size * 2.1)} style={{ width: Math.round(size * 2.1), height: Math.round(size * 2.1) }} />
+      <span>Pul<span className="wm-accent">se</span></span>
     </span>
   );
 }

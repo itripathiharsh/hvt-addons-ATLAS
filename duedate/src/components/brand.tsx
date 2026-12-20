@@ -10,8 +10,8 @@ export function Mark({ size = 22 }: { size?: number }) {
 export function Wordmark({ size = 18 }: { size?: number }) {
   return (
     <span className="wordmark" aria-label="Duedate">
-      <Mark size={Math.round(size * 1.3)} />
-      <span style={{ fontSize: size }}>Duedate</span>
+      <Mark size={Math.round(size * 2.1)} />
+      <span style={{ fontSize: Math.round(size * 1.2) }}>Due<span className="wm-accent">date</span></span>
     </span>
   );
 }

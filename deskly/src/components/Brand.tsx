@@ -8,9 +8,9 @@ export function Mark({ size = 24 }: { size?: number }) {
 /** The Deskly wordmark: the mark plus "Deskly" set in Space Grotesk. */
 export function Wordmark({ size = 18, href = "/" }: { size?: number; href?: string | null }) {
   const inner = (
-    <span className="wordmark" style={{ fontSize: size }}>
-      <Mark size={Math.round(size * 1.25)} />
-      Deskly
+    <span className="wordmark" style={{ fontSize: Math.round(size * 1.2) }}>
+      <Mark size={Math.round(size * 2.1)} />
+      <span>Desk<span className="wm-accent">ly</span></span>
     </span>
   );
   return href ? <Link href={href} aria-label="Deskly home">{inner}</Link> : inner;

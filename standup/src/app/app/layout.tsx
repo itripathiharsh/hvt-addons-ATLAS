@@ -42,7 +42,7 @@ export default async function AppLayout({ children }: { children: ReactNode }) {
 
   const sideTop = (
     <Link href="/app/today" className="ws" aria-label={`${org?.name ?? "Workspace"} home`}>
-      <span className="ws-mark"><Mark size={24} /></span>
+      <span className="ws-mark"><Mark size={30} /></span>
       <span className="col grow">
         <span className="ws-name trunc">{org?.name ?? "Workspace"}</span>
         <span className="ws-sub">{v.teams.length} team{v.teams.length === 1 ? "" : "s"} · Standup</span>

@@ -2,23 +2,16 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { mdLite } from "@/lib/md";
 
-/** The Standup mark: a keycap holding three lines (yesterday, today, blockers), the last one lit. */
+/** The Standup mark (public/brand/mark.png). */
 export function Mark({ size = 20 }: { size?: number }) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 20 20" fill="none" aria-hidden="true">
-      <rect x="0.5" y="0.5" width="19" height="19" rx="5" fill="#18181b" stroke="#34343a" />
-      <rect x="1" y="16.5" width="18" height="2.5" rx="1.2" fill="#0e0e10" opacity="0.6" />
-      <rect x="5" y="5" width="10" height="1.8" rx="0.9" fill="#a0a0a8" />
-      <rect x="5" y="8.6" width="6.5" height="1.8" rx="0.9" fill="#6c6c74" />
-      <rect x="5" y="12.2" width="8" height="1.8" rx="0.9" fill="#FFB020" />
-    </svg>
-  );
+  // eslint-disable-next-line @next/next/no-img-element
+  return <img src="/brand/mark.png" width={size} height={size} alt="" aria-hidden="true" style={{ display: "block", objectFit: "contain", flex: "none" }} />;
 }
 
 export function Brand({ href = "/", size = 16 }: { href?: string; size?: number }) {
   return (
-    <Link href={href} className="wordmark" aria-label="Standup home" style={{ fontSize: size }}>
-      <Mark size={Math.round(size * 1.3)} />
+    <Link href={href} className="wordmark" aria-label="Standup home" style={{ fontSize: Math.round(size * 1.2) }}>
+      <Mark size={Math.round(size * 2.1)} />
       standup
     </Link>
   );
