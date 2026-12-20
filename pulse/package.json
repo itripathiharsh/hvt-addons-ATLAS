@@ -1,0 +1,30 @@
+{
+  "name": "pulse",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pulse by HVT: anonymous pulse surveys, eNPS, onboarding and exit surveys. An Atlas add-on.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "seed:reset": "node -e \"require('fs').rmSync('.data/db.json',{force:true});console.log('Demo data cleared; it is re-seeded on next request.')\""
+  },
+  "engines": { "node": ">=20.9" },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.0",
+    "geist": "^1.3.1",
+    "next": "^15.5.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.2.0"
+  }
+}

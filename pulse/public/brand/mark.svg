@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Placeholder mark for Pulse: a dot with a rising pulse arc inside soft ripples. Final logo comes later. -->
+  <defs>
+    <linearGradient id="pulse-g" x1="8" y1="56" x2="56" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E5487A"/>
+      <stop offset="1" stop-color="#FF8A9E"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#141417"/>
+  <circle cx="32" cy="32" r="21" stroke="url(#pulse-g)" stroke-opacity=".28" stroke-width="2"/>
+  <circle cx="32" cy="32" r="13.5" stroke="url(#pulse-g)" stroke-opacity=".5" stroke-width="2"/>
+  <path d="M12 36h9l4-9 6 15 5-11 3 5h13" stroke="url(#pulse-g)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
